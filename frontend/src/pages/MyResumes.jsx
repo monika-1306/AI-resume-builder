@@ -14,7 +14,7 @@ function MyResumes() {
   const fetchResumes = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/resume/all"
+        "https://ai-resume-builder-d1e3.onrender.com/api/resume/all"
       );
 
       setResumes(res.data);
@@ -26,7 +26,7 @@ function MyResumes() {
   const deleteResume = async (id) => {
     try {
       await axios.delete(
-        `http://localhost:5000/api/resume/delete/${id}`
+        `https://ai-resume-builder-d1e3.onrender.com/api/resume/delete/${id}`
       );
 
       alert("Resume Deleted Successfully");

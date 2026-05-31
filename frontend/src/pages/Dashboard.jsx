@@ -12,7 +12,7 @@ function Dashboard() {
 const fetchCount = async () => {
   try {
     const res = await axios.get(
-      "http://localhost:5000/api/resume/count"
+      "https://ai-resume-builder-d1e3.onrender.com/api/resume/count"
     );
 
     setTotalResumes(res.data.totalResumes);

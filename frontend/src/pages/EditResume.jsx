@@ -18,7 +18,7 @@ function EditResume() {
   const updateResume = async () => {
     try {
       await axios.put(
-        `https://ai-resume-builder-d1e3.onrender.com/api/resume/update/${resume._id}`,
+        `http://localhost:5000/api/resume/update/${resume._id}`,
         resume
       );
 
